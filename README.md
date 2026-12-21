@@ -14,6 +14,8 @@
   <sub><strong>Scan to open the GitHub repository</strong></sub>
 </p>
 
+![AdBuster Project](https://raw.githubusercontent.com/AdBusterOfficial/AdBusterOfficial/main/AdBuster%20Project%20WWW2.png)
+
 ---
 
 ## 🚀 About the Project
