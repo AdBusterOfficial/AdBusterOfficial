@@ -8,6 +8,8 @@
   ❖ Advanced Windows tool for real‑time TV ad volume stabilization using CEPA logic + Broadlink IR.
 </p>
 
+<br>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/AdBusterOfficial/main/AdBuster%20Project%20WWW2.png" alt="AdBuster Project" width="500">
 </p>
