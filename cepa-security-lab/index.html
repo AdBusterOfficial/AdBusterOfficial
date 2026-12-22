@@ -1,1 +1,244 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>CEPA Security Lab | AdBuster Research Labs</title>
+<meta name="description" content="CEPA Security Lab – experimental research into Contextual Event Pattern Analysis for cybersecurity event analysis.">
+<style>
+:root {
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --text: #172033;
+  --muted: #64748b;
+  --accent: #1769aa;
+  --border: #e2e8f0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+header {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  padding: 22px 6%;
+}
+.header-inner {
+  max-width: 1100px;
+  margin: auto;
+  font-weight: bold;
+  letter-spacing: .3px;
+}
+main {
+  max-width: 1100px;
+  margin: 42px auto;
+  padding: 0 22px;
+}
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+}
+.hero img {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  margin: 0 auto 25px;
+  border-radius: 10px;
+}
+h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.2; }
+h2 { font-size: 25px; margin-top: 0; }
+.subtitle { color: var(--muted); font-size: 18px; }
+section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px;
+  margin-top: 24px;
+}
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  padding: 13px 23px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+.button:hover { background: #125487; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+th, td {
+  padding: 13px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+th { background: #f1f5f9; }
+.highlight { color: #087443; font-weight: bold; }
+ul, ol { padding-left: 24px; }
+.note {
+  background: #f1f6fb;
+  border-left: 4px solid var(--accent);
+  padding: 15px 18px;
+  border-radius: 5px;
+}
+footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 30px 15px;
+  margin-top: 40px;
+  border-top: 1px solid var(--border);
+}
+@media(max-width:600px) {
+  main { margin-top: 20px; padding: 0 14px; }
+  .hero, section { padding: 20px; }
+  th, td { padding: 9px 6px; font-size: 13px; }
+}
+</style>
+</head>
+<body>
 
+<header>
+  <div class="header-inner">AdBuster Research Labs</div>
+</header>
+
+<main>
+
+<div class="hero">
+  <img src="Cepa_Security_Lab.png" alt="CEPA Security Lab">
+  <h1>CEPA Security Lab</h1>
+  <p class="subtitle">
+    Contextual Event Pattern Analysis for Cybersecurity
+  </p>
+  <p>
+    An experimental research prototype exploring how contextual
+    event analysis can support cybersecurity event interpretation
+    and decision-making.
+  </p>
+  <a class="button"
+     href="CEPA_Security_Lab_Research_Prototype_PL_EN.html">
+     Open Interactive Demonstration
+  </a>
+</div>
+
+<section>
+  <h2>First Public Research Publication</h2>
+  <p>
+    CEPA Security Lab is the first public research release
+    exploring the application of Contextual Event Pattern Analysis
+    (CEPA) to cybersecurity event analysis.
+  </p>
+  <p>
+    The prototype examines sequences of events, identifies
+    behavioural patterns and produces decisions supported by
+    contextual analysis.
+  </p>
+</section>
+
+<section>
+  <h2>First Experimental Evaluation</h2>
+  <p>
+    The initial evaluation contains 1,000 test histories and
+    compares CEPA with a baseline method.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Metric</th>
+        <th>Baseline</th>
+        <th>CEPA</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Decision accuracy</td>
+        <td>57.9%</td>
+        <td class="highlight">74.7%</td>
+      </tr>
+      <tr>
+        <td>Correctly identified threats</td>
+        <td>420</td>
+        <td class="highlight">422</td>
+      </tr>
+      <tr>
+        <td>False alerts</td>
+        <td>341</td>
+        <td class="highlight">175</td>
+      </tr>
+      <tr>
+        <td>Missed threats</td>
+        <td>80</td>
+        <td>78</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="note">
+    The results indicate improved decision accuracy and fewer
+    false alerts within the tested dataset.
+  </p>
+</section>
+
+<section>
+  <h2>Explore the Demonstration</h2>
+  <ol>
+    <li>Open the interactive demonstration.</li>
+    <li>Select English or Polish.</li>
+    <li>Run the test covering 1,000 histories.</li>
+    <li>Review overall results and the baseline comparison.</li>
+    <li>Inspect individual histories, events and CEPA decisions.</li>
+    <li>Examine activated and inactive rules and audit traces.</li>
+    <li>Export the CSV results for independent analysis.</li>
+  </ol>
+  <a class="button"
+     href="CEPA_Security_Lab_Research_Prototype_PL_EN.html">
+     Launch CEPA Security Lab
+  </a>
+</section>
+
+<section>
+  <h2>Research Transparency</h2>
+  <p>
+    The CSV export makes the test results available for
+    independent examination. Visitors can investigate individual
+    histories, decisions and recorded analysis results.
+  </p>
+  <p>
+    The objective is to encourage technical discussion,
+    independent evaluation and further research.
+  </p>
+</section>
+
+<section>
+  <h2>Research Status</h2>
+  <p><strong>Experimental Research Prototype</strong></p>
+  <p>
+    This publication presents experimental findings from a
+    defined test dataset. It does not establish detection
+    effectiveness in real-world cybersecurity environments.
+    Further testing, independent validation and development
+    are required.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  © 2026 D.P-G. | AdBuster Research Labs, Dublin
+</footer>
+
+</body>
+</html>
+```
