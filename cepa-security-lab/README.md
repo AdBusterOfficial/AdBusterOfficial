@@ -14,16 +14,39 @@ The demonstration supports English and Polish, with English selected by default.
 
 ## First Experimental Evaluation
 
-The initial evaluation contains 1,000 test histories and compares CEPA with a baseline method.
+The initial evaluation contains **1,000 test histories** and compares CEPA contextual rules with a baseline single-signal method.
 
 | Metric | Baseline | CEPA |
 |---|---:|---:|
 | Decision accuracy | 57.9% | **74.7%** |
+| Precision | 55.2% | **70.7%** |
+| Recall (threat detection) | 84.0% | **84.4%** |
+| F1 score | 66.6% | **76.9%** |
 | Correctly identified threats | 420 | **422** |
 | False alerts | 341 | **175** |
 | Missed threats | 80 | **78** |
 
-The initial results show improved decision accuracy and a substantial reduction in false alerts within the tested dataset.
+The initial results show that CEPA achieved nearly the same threat detection rate as the baseline while reducing false alerts by approximately **48.7%**.
+
+Decision accuracy increased from 57.9% to 74.7%, indicating improved overall classification performance within the tested dataset.
+
+### CEPA Decision Distribution
+
+Across the 1,000 histories, CEPA produced:
+
+- **597 ALERT** decisions
+- **288 OBSERVE** decisions
+- **115 NORMAL** decisions
+
+Only ALERT is counted as a positive threat detection in the binary evaluation matrix. OBSERVE remains a separate decision and is not counted as an alert.
+
+### Audit Replay Agreement
+
+**1,000 / 1,000 histories (100%)**
+
+The replayed CEPA results agreed with their recorded rule traces across all 1,000 test histories.
+
+This measures consistency between the decisions and their recorded rule traces. It does not mean that all 1,000 security classifications were correct.
 
 ## How to Use the Demo
 
@@ -41,13 +64,15 @@ The CSV export allows visitors to examine the individual test histories and eval
 
 The prototype also exposes decision information and audit traces, making it possible to investigate not only the final outcome but also the reasoning recorded by the experimental analysis.
 
+The evaluation distinguishes between threat detection, false alerts, missed threats and the separate OBSERVE decision.
+
 ## Research Status
 
 **Status: Experimental Research Prototype**
 
 This is an initial research publication, not a finished cybersecurity product.
 
-The reported results apply to the defined test dataset. They do not yet establish detection effectiveness in real-world cybersecurity environments. Further testing, validation and development are required.
+The reported results apply to the defined test dataset. They do not yet establish detection effectiveness in real-world cybersecurity environments. Further testing, independent validation and development are required.
 
 The objective is to investigate the potential of contextual event analysis as an alternative approach to security event interpretation.
 
