@@ -1,44 +1,56 @@
 # CEPA Security Lab
 
-**CEPA Security Lab** is an experimental research prototype exploring how Contextual Event Pattern Analysis (CEPA) can be applied to cybersecurity event analysis.
+![CEPA Security Lab](Cepa_Security_Lab.png)
 
-The demonstration includes 1,000 test histories, decision analysis, activated rules, audit traces, and individual case reviews.
+**CEPA Security Lab** is the first public research release exploring the application of **Contextual Event Pattern Analysis (CEPA)** to cybersecurity event analysis.
 
-### Interactive Demonstration
+This experimental research prototype demonstrates how contextual analysis can be used to examine sequences of events, identify behavioural patterns and support security-related decisions.
 
-[**Open CEPA Security Lab – Research Prototype (EN / PL)**](https://adbusterofficial.github.io/AdBusterOfficial/cepa-security-lab/CEPA_Security_Lab_Research_Prototype_PL_EN.html)
+## Interactive Demonstration
 
-The demo supports English and Polish, with English as the default language.
+[**Open CEPA Security Lab – Interactive Demo (EN / PL)**](https://adbusterofficial.github.io/AdBusterOfficial/cepa-security-lab/CEPA_Security_Lab_Research_Prototype_PL_EN.html)
 
-### How to Use the Demo
+The demonstration supports English and Polish, with English selected by default.
+
+## First Experimental Evaluation
+
+The initial evaluation contains 1,000 test histories and compares CEPA with a baseline method.
+
+| Metric | Baseline | CEPA |
+|---|---:|---:|
+| Decision accuracy | 57.9% | **74.7%** |
+| Correctly identified threats | 420 | **422** |
+| False alerts | 341 | **175** |
+| Missed threats | 80 | **78** |
+
+The initial results show improved decision accuracy and a substantial reduction in false alerts within the tested dataset.
+
+## How to Use the Demo
 
 1. Open the interactive demonstration using the link above.
-2. Select your preferred language. English is selected by default.
-3. Click **Run Test – 1,000 Histories** to start the analysis.
-4. Review the overall results, including the CEPA decisions, false alerts, and missed threats.
-5. Examine the comparison between CEPA contextual rules and the baseline method.
-6. Browse the history table. Use the filters to find specific cases, such as false alerts, missed threats, or individual decision types.
-7. Click any history row to inspect its events, analysis results, decision, and the full trace of activated and inactive CEPA rules.
-8. Use **Export Results CSV** to save the test results for further examination.
+2. Select English or Polish.
+3. Click **Run Test – 1,000 Histories**.
+4. Review the overall results and the comparison with the baseline.
+5. Explore individual histories and their events.
+6. Inspect CEPA decisions, scores and activated or inactive rules.
+7. Export the results as a CSV file for independent analysis.
 
-### Understanding the Results
+## Research Transparency
 
-The prototype presents three possible CEPA decisions:
+The CSV export allows visitors to examine the individual test histories and evaluate the results independently.
 
-- **ALERT** – a potential threat is identified.
-- **OBSERVE** – the available evidence requires observation rather than an alert.
-- **NORMAL** – the analysed history is classified as normal.
+The prototype also exposes decision information and audit traces, making it possible to investigate not only the final outcome but also the reasoning recorded by the experimental analysis.
 
-The audit trace explains which rules were activated and how they contributed to the decision.
+## Research Status
 
-### Research Status
+**Status: Experimental Research Prototype**
 
-This project is part of ongoing research into contextual event analysis and decision-making. The current prototype demonstrates experimental logic and results from a defined test dataset. These results do not yet establish real-world cybersecurity detection effectiveness.
+This is an initial research publication, not a finished cybersecurity product.
 
-**Project:** CEPA – Contextual Event Pattern Analysis  
-**Status:** Experimental Research Prototype
+The reported results apply to the defined test dataset. They do not yet establish detection effectiveness in real-world cybersecurity environments. Further testing, validation and development are required.
+
+The objective is to investigate the potential of contextual event analysis as an alternative approach to security event interpretation.
 
 ---
 
-**Created by D.P-G. | AdBuster Research Labs, Dublin**  
-© 2026 D.P-G. All rights reserved.
+© 2026 D.P-G. | AdBuster Research Labs, Dublin
