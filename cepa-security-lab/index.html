@@ -128,12 +128,11 @@ footer {
     event analysis can support cybersecurity event interpretation
     and decision-making.
   </p>
-  
+
   <a class="button"
-   href="CEPA_Security_Lab_Research_Prototype_PL_EN.html">
-   Launch CEPA Security Lab
-</a>
- 
+     href="CEPA_Security_Lab_Research_Prototype_PL_EN.html">
+     Launch CEPA Security Lab
+  </a>
 </div>
 
 <section>
@@ -154,8 +153,9 @@ footer {
   <h2>First Experimental Evaluation</h2>
   <p>
     The initial evaluation contains 1,000 test histories and
-    compares CEPA with a baseline method.
+    compares CEPA contextual rules with a baseline single-signal method.
   </p>
+
   <table>
     <thead>
       <tr>
@@ -169,6 +169,21 @@ footer {
         <td>Decision accuracy</td>
         <td>57.9%</td>
         <td class="highlight">74.7%</td>
+      </tr>
+      <tr>
+        <td>Precision</td>
+        <td>55.2%</td>
+        <td class="highlight">70.7%</td>
+      </tr>
+      <tr>
+        <td>Recall (threat detection)</td>
+        <td>84.0%</td>
+        <td class="highlight">84.4%</td>
+      </tr>
+      <tr>
+        <td>F1 score</td>
+        <td>66.6%</td>
+        <td class="highlight">76.9%</td>
       </tr>
       <tr>
         <td>Correctly identified threats</td>
@@ -187,9 +202,46 @@ footer {
       </tr>
     </tbody>
   </table>
+
   <p class="note">
-    The results indicate improved decision accuracy and fewer
-    false alerts within the tested dataset.
+    CEPA achieved nearly the same threat detection rate as the
+    baseline while reducing false alerts by approximately 48.7%.
+    Decision accuracy increased from 57.9% to 74.7% within
+    the tested dataset.
+  </p>
+</section>
+
+<section>
+  <h2>CEPA Decision Distribution</h2>
+  <p>
+    Across the 1,000 test histories, CEPA produced three distinct
+    decision categories:
+  </p>
+  <ul>
+    <li><strong>ALERT: 597</strong> — potential threats identified by CEPA.</li>
+    <li><strong>OBSERVE: 288</strong> — situations requiring observation.</li>
+    <li><strong>NORMAL: 115</strong> — no alert generated.</li>
+  </ul>
+  <p>
+    The binary evaluation matrix counts ALERT only as a positive
+    threat detection. OBSERVE remains a separate decision and is
+    not counted as an alert.
+  </p>
+</section>
+
+<section>
+  <h2>Audit Replay Agreement</h2>
+  <p>
+    <strong>1,000 / 1,000 histories (100%)</strong>
+  </p>
+  <p>
+    The replayed CEPA results agreed with their recorded rule
+    traces across all 1,000 test histories.
+  </p>
+  <p>
+    This measures consistency between the decisions and their
+    recorded rule traces. It does not mean that all 1,000
+    security classifications were correct.
   </p>
 </section>
 
@@ -204,7 +256,6 @@ footer {
     <li>Examine activated and inactive rules and audit traces.</li>
     <li>Export the CSV results for independent analysis.</li>
   </ol>
-
 </section>
 
 <section>
@@ -213,6 +264,15 @@ footer {
     The CSV export makes the test results available for
     independent examination. Visitors can investigate individual
     histories, decisions and recorded analysis results.
+  </p>
+  <p>
+    The prototype exposes decision information and audit traces,
+    allowing visitors to examine not only the final outcome but
+    also the reasoning recorded by the experimental analysis.
+  </p>
+  <p>
+    The evaluation distinguishes between threat detection,
+    false alerts, missed threats and the separate OBSERVE decision.
   </p>
   <p>
     The objective is to encourage technical discussion,
@@ -229,6 +289,11 @@ footer {
     effectiveness in real-world cybersecurity environments.
     Further testing, independent validation and development
     are required.
+  </p>
+  <p>
+    The objective is to investigate the potential of contextual
+    event analysis as an alternative approach to security event
+    interpretation.
   </p>
 </section>
 
